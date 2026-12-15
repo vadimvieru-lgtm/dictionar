@@ -1,34 +1,38 @@
-﻿##### \# Dicționar RO-EN
+﻿@"
 
-##### 
+\# Dicționar RO-EN
 
-##### \## Scopul aplicației
 
-##### Aplicație web simplă pentru căutarea traducerii unor cuvinte din română în engleză.
 
-##### 
+\## Scopul aplicației
 
-##### \## Autor
+Aplicație web simplă pentru căutarea traducerii unor cuvinte din română în engleză.
 
-##### Vadim
 
-##### 
 
-##### \## Structura proiectului
+\## Autor
 
-##### \- index.html – pagina principală
+Vadim
 
-##### \- style.css – stilurile paginii
 
-##### \- script.js – funcția de căutare
 
-##### 
+\## Structura proiectului
 
-##### \## Funcții
+\- index.html – pagina principală
 
-##### \- Căutarea unui cuvânt
+\- style.css – stilurile paginii
 
-##### \- Afișarea traducerii
+\- script.js – funcția de căutare
 
-##### \- Mesaj „Cuvânt negăsit" dacă nu există
+
+
+\## Funcții
+
+\- Căutarea unui cuvânt
+
+\- Afișarea traducerii
+
+\- Mesaj „Cuvânt negăsit" dacă nu există
+
+"@ | Set-Content README.md -Encoding utf8
 
