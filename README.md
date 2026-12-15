@@ -15,3 +15,8 @@ Vadim
 - Căutarea unui cuvânt
 - Afișarea traducerii
 - Mesaj „Cuvânt negăsit" dacă nu există
+
+## Mod de utilizare
+1. Deschide fisierul index.html in browser.
+2. Scrie un cuvant in romana (de exemplu: casa).
+3. Apasa butonul Cauta pentru a vedea traducerea.
