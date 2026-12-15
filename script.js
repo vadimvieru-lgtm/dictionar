@@ -1,0 +1,1 @@
+﻿const words={"casa":"house","carte":"book","apa":"water"};function cauta(){const q=document.getElementById("q").value.toLowerCase();document.getElementById("rez").textContent=words[q]||"Cuvant negasit";}
