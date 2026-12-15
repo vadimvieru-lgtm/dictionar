@@ -1,38 +1,17 @@
-﻿@"
+# Dicționar RO-EN
 
-\# Dicționar RO-EN
-
-
-
-\## Scopul aplicației
-
+## Scopul aplicației
 Aplicație web simplă pentru căutarea traducerii unor cuvinte din română în engleză.
 
-
-
-\## Autor
-
+## Autor
 Vadim
 
+## Structura proiectului
+- index.html – pagina principală
+- style.css – stilurile paginii
+- script.js – funcția de căutare
 
-
-\## Structura proiectului
-
-\- index.html – pagina principală
-
-\- style.css – stilurile paginii
-
-\- script.js – funcția de căutare
-
-
-
-\## Funcții
-
-\- Căutarea unui cuvânt
-
-\- Afișarea traducerii
-
-\- Mesaj „Cuvânt negăsit" dacă nu există
-
-"@ | Set-Content README.md -Encoding utf8
-
+## Funcții
+- Căutarea unui cuvânt
+- Afișarea traducerii
+- Mesaj „Cuvânt negăsit" dacă nu există
